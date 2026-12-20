@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 219,
+ "ciclos": 220,
  "bots": [
   {
    "id": 1,
@@ -84,15 +84,20 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 6.32
+   "equity": 6.33
   },
   {
    "id": 4,
    "nombre": "Solar",
    "moneda": "SOL",
    "capital_inicial": 7.0,
-   "efectivo": 6.065149999999999,
-   "posicion": null,
+   "efectivo": 2.0754943299999997,
+   "posicion": {
+    "entrada": 60.04,
+    "margen": 3.9423474999999994,
+    "cantidad": 0.13132403397734843,
+    "abierta": "2026-12-20 01:54 UTC"
+   },
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 27,
@@ -110,7 +115,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 6.07
+   "equity": 6.02
   },
   {
    "id": 5,
@@ -141,7 +146,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 4.93
+   "equity": 4.91
   }
  ],
  "historial": {
@@ -364,7 +369,8 @@
    47175.09,
    46954.2978373605,
    46936.2,
-   47079.15
+   47079.15,
+   47012.95
   ],
   "ETH": [
    2446.86,
@@ -585,7 +591,8 @@
    1561.14,
    1554.285656766484,
    1545.92,
-   1560.58
+   1560.58,
+   1564.08
   ],
   "SOL": [
    106.08,
@@ -806,7 +813,8 @@
    60.19,
    59.91009502917123,
    59.75,
-   60.19
+   60.19,
+   60.04
   ],
   "DOGE": [
    0.08165,
@@ -1027,10 +1035,12 @@
    0.04996,
    0.049937439859021854,
    0.04958,
-   0.0501
+   0.0501,
+   0.04983
   ]
  },
  "eventos": [
+  "2026-12-20 01:54 UTC · Solar compra SOL a 60.0400 (margen $3.94, x2)",
   "2026-12-19 06:56 UTC · Dogo compra DOGE a 0.0499 (margen $3.31, x1)",
   "2026-12-19 06:56 UTC · Éter compra ETH a 1,565.1800 (margen $5.60, x1)",
   "2026-12-04 09:50 UTC · Dogo cierra DOGE (tendencia a la baja): -0.03 USD",
@@ -1935,15 +1945,19 @@
   [
    "2026-12-19 23:13 UTC",
    182.93
+  ],
+  [
+   "2026-12-20 01:54 UTC",
+   182.87
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-19 23:13 UTC",
+ "actualizado": "2026-12-20 01:54 UTC",
  "precios": {
-  "BTC": 47079.15,
-  "ETH": 1560.58,
-  "SOL": 60.19,
-  "DOGE": 0.0501
+  "BTC": 47012.95,
+  "ETH": 1564.08,
+  "SOL": 60.04,
+  "DOGE": 0.04983
  },
  "vivos": 5
 }
