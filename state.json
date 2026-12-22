@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 231,
+ "ciclos": 232,
  "bots": [
   {
    "id": 1,
@@ -112,8 +112,13 @@
    "nombre": "Dogo",
    "moneda": "DOGE",
    "capital_inicial": 6.0,
-   "efectivo": 4.690095731303133,
-   "posicion": null,
+   "efectivo": 1.5288774064901949,
+   "posicion": {
+    "entrada": 0.0509,
+    "margen": 3.1423641399730995,
+    "cantidad": 61.736034184147336,
+    "abierta": "2026-12-22 21:35 UTC"
+   },
    "genes": {
     "ema_rapida": 8,
     "ema_lenta": 27,
@@ -131,7 +136,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 4.69
+   "equity": 4.67
   }
  ],
  "historial": {
@@ -366,7 +371,8 @@
    44704.71,
    44996.37,
    45467.27,
-   45223.33
+   45223.33,
+   47718.9
   ],
   "ETH": [
    2446.86,
@@ -599,7 +605,8 @@
    1473.68,
    1484.9,
    1469.08,
-   1466.11
+   1466.11,
+   1540.74
   ],
   "SOL": [
    106.08,
@@ -832,7 +839,8 @@
    57.06,
    57.45,
    57.47,
-   57.14
+   57.14,
+   60.53
   ],
   "DOGE": [
    0.08165,
@@ -1065,10 +1073,12 @@
    0.04738,
    0.04735,
    0.04752,
-   0.04714
+   0.04714,
+   0.0509
   ]
  },
  "eventos": [
+  "2026-12-22 21:35 UTC · Dogo compra DOGE a 0.0509 (margen $3.14, x1)",
   "2026-12-22 16:16 UTC · Éter cierra ETH (tendencia a la baja): -0.16 USD",
   "2026-12-21 20:21 UTC · Dogo cierra DOGE (tendencia a la baja): -0.07 USD",
   "2026-12-21 20:21 UTC · Solar cierra SOL (stop loss): -0.44 USD",
@@ -2029,15 +2039,19 @@
   [
    "2026-12-22 16:16 UTC",
    181.76
+  ],
+  [
+   "2026-12-22 21:35 UTC",
+   181.74
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-22 16:16 UTC",
+ "actualizado": "2026-12-22 21:35 UTC",
  "precios": {
-  "BTC": 45223.33,
-  "ETH": 1466.11,
-  "SOL": 57.14,
-  "DOGE": 0.04714
+  "BTC": 47718.9,
+  "ETH": 1540.74,
+  "SOL": 60.53,
+  "DOGE": 0.0509
  },
  "vivos": 5
 }
