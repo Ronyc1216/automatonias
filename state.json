@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 232,
+ "ciclos": 233,
  "bots": [
   {
    "id": 1,
@@ -60,8 +60,13 @@
    "nombre": "Éter",
    "moneda": "ETH",
    "capital_inicial": 7.0,
-   "efectivo": 5.882790964401017,
-   "posicion": null,
+   "efectivo": 0.6748737794360844,
+   "posicion": {
+    "entrada": 1519.39,
+    "margen": 5.176856048672895,
+    "cantidad": 0.0034071937084441087,
+    "abierta": "2026-12-23 01:43 UTC"
+   },
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 33,
@@ -79,7 +84,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.88
+   "equity": 5.85
   },
   {
    "id": 4,
@@ -136,7 +141,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 4.67
+   "equity": 4.6
   }
  ],
  "historial": {
@@ -372,7 +377,8 @@
    44996.37,
    45467.27,
    45223.33,
-   47718.9
+   47718.9,
+   47170.78
   ],
   "ETH": [
    2446.86,
@@ -606,7 +612,8 @@
    1484.9,
    1469.08,
    1466.11,
-   1540.74
+   1540.74,
+   1519.39
   ],
   "SOL": [
    106.08,
@@ -840,7 +847,8 @@
    57.45,
    57.47,
    57.14,
-   60.53
+   60.53,
+   58.87
   ],
   "DOGE": [
    0.08165,
@@ -1074,10 +1082,12 @@
    0.04735,
    0.04752,
    0.04714,
-   0.0509
+   0.0509,
+   0.04977
   ]
  },
  "eventos": [
+  "2026-12-23 01:43 UTC · Éter compra ETH a 1,519.3900 (margen $5.18, x1)",
   "2026-12-22 21:35 UTC · Dogo compra DOGE a 0.0509 (margen $3.14, x1)",
   "2026-12-22 16:16 UTC · Éter cierra ETH (tendencia a la baja): -0.16 USD",
   "2026-12-21 20:21 UTC · Dogo cierra DOGE (tendencia a la baja): -0.07 USD",
@@ -2043,15 +2053,19 @@
   [
    "2026-12-22 21:35 UTC",
    181.74
+  ],
+  [
+   "2026-12-23 01:43 UTC",
+   181.64
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-22 21:35 UTC",
+ "actualizado": "2026-12-23 01:43 UTC",
  "precios": {
-  "BTC": 47718.9,
-  "ETH": 1540.74,
-  "SOL": 60.53,
-  "DOGE": 0.0509
+  "BTC": 47170.78,
+  "ETH": 1519.39,
+  "SOL": 58.87,
+  "DOGE": 0.04977
  },
  "vivos": 5
 }
