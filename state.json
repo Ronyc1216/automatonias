@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 234,
+ "ciclos": 235,
  "bots": [
   {
    "id": 1,
@@ -84,7 +84,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.87
+   "equity": 5.76
   },
   {
    "id": 4,
@@ -117,12 +117,12 @@
    "nombre": "Dogo",
    "moneda": "DOGE",
    "capital_inicial": 6.0,
-   "efectivo": 1.5288774064901949,
+   "efectivo": 1.465975202845529,
    "posicion": {
-    "entrada": 0.0509,
-    "margen": 3.1423641399730995,
-    "cantidad": 61.736034184147336,
-    "abierta": "2026-12-22 21:35 UTC"
+    "entrada": 0.04837,
+    "margen": 3.0130786732514405,
+    "cantidad": 62.29230252742279,
+    "abierta": "2026-12-23 15:16 UTC"
    },
    "genes": {
     "ema_rapida": 8,
@@ -137,11 +137,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 8,
+   "operaciones": 9,
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 4.58
+   "equity": 4.48
   }
  ],
  "historial": {
@@ -379,7 +379,8 @@
    45223.33,
    47718.9,
    47170.78,
-   47290.02
+   47290.02,
+   46383.38
   ],
   "ETH": [
    2446.86,
@@ -615,7 +616,8 @@
    1466.11,
    1540.74,
    1519.39,
-   1524.69
+   1524.69,
+   1492.95
   ],
   "SOL": [
    106.08,
@@ -851,7 +853,8 @@
    57.14,
    60.53,
    58.87,
-   59.03
+   59.03,
+   58.19
   ],
   "DOGE": [
    0.08165,
@@ -1087,10 +1090,13 @@
    0.04714,
    0.0509,
    0.04977,
-   0.04948
+   0.04948,
+   0.04837
   ]
  },
  "eventos": [
+  "2026-12-23 15:16 UTC · Dogo compra DOGE a 0.0484 (margen $3.01, x1)",
+  "2026-12-23 15:16 UTC · Dogo cierra DOGE (stop loss): -0.17 USD",
   "2026-12-23 01:43 UTC · Éter compra ETH a 1,519.3900 (margen $5.18, x1)",
   "2026-12-22 21:35 UTC · Dogo compra DOGE a 0.0509 (margen $3.14, x1)",
   "2026-12-22 16:16 UTC · Éter cierra ETH (tendencia a la baja): -0.16 USD",
@@ -2065,15 +2071,19 @@
   [
    "2026-12-23 07:51 UTC",
    181.64
+  ],
+  [
+   "2026-12-23 15:16 UTC",
+   181.43
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-23 07:51 UTC",
+ "actualizado": "2026-12-23 15:16 UTC",
  "precios": {
-  "BTC": 47290.02,
-  "ETH": 1524.69,
-  "SOL": 59.03,
-  "DOGE": 0.04948
+  "BTC": 46383.38,
+  "ETH": 1492.95,
+  "SOL": 58.19,
+  "DOGE": 0.04837
  },
  "vivos": 5
 }
