@@ -1,15 +1,20 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 238,
+ "ciclos": 239,
  "bots": [
   {
    "id": 1,
    "nombre": "Satoshi",
    "moneda": "BTC",
    "capital_inicial": 120.0,
-   "efectivo": 115.01670809736974,
-   "posicion": null,
+   "efectivo": 44.43555500633782,
+   "posicion": {
+    "entrada": 48367.04,
+    "margen": 70.16019193939555,
+    "cantidad": 0.0014505785745705245,
+    "abierta": "2026-12-24 14:36 UTC"
+   },
    "genes": {
     "ema_rapida": 8,
     "ema_lenta": 37,
@@ -27,7 +32,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 115.02
+   "equity": 114.6
   },
   {
    "id": 2,
@@ -58,7 +63,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 50.0
+   "equity": 51.57
   },
   {
    "id": 3,
@@ -89,15 +94,20 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.92
+   "equity": 6.01
   },
   {
    "id": 4,
    "nombre": "Solar",
    "moneda": "SOL",
    "capital_inicial": 7.0,
-   "efectivo": 5.581536112475016,
-   "posicion": null,
+   "efectivo": 1.9100016576889502,
+   "posicion": {
+    "entrada": 60.43,
+    "margen": 3.6279984731087604,
+    "cantidad": 0.12007276098324543,
+    "abierta": "2026-12-24 14:36 UTC"
+   },
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 27,
@@ -115,7 +125,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.58
+   "equity": 5.54
   },
   {
    "id": 5,
@@ -146,7 +156,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 4.57
+   "equity": 4.59
   }
  ],
  "historial": {
@@ -388,7 +398,8 @@
    46383.38,
    47259.51,
    46904.64,
-   47597.87
+   47597.87,
+   48367.04
   ],
   "ETH": [
    2446.86,
@@ -628,7 +639,8 @@
    1492.95,
    1522.98,
    1523.3,
-   1539.61
+   1539.61,
+   1565.54
   ],
   "SOL": [
    106.08,
@@ -868,7 +880,8 @@
    58.19,
    59.49,
    58.88,
-   59.49
+   59.49,
+   60.43
   ],
   "DOGE": [
    0.08165,
@@ -1108,10 +1121,13 @@
    0.04837,
    0.04957,
    0.04947,
-   0.04991
+   0.04991,
+   0.05015
   ]
  },
  "eventos": [
+  "2026-12-24 14:36 UTC · Solar compra SOL a 60.4300 (margen $3.63, x2)",
+  "2026-12-24 14:36 UTC · Satoshi compra BTC a 48,367.0400 (margen $70.16, x1)",
   "2026-12-24 06:58 UTC · Halcón compra BTC a 47,597.8700 (margen $32.38, x3)",
   "2026-12-23 15:16 UTC · Dogo compra DOGE a 0.0484 (margen $3.01, x1)",
   "2026-12-23 15:16 UTC · Dogo cierra DOGE (stop loss): -0.17 USD",
@@ -2105,15 +2121,19 @@
   [
    "2026-12-24 06:58 UTC",
    181.09
+  ],
+  [
+   "2026-12-24 14:36 UTC",
+   182.31
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-24 06:58 UTC",
+ "actualizado": "2026-12-24 14:36 UTC",
  "precios": {
-  "BTC": 47597.87,
-  "ETH": 1539.61,
-  "SOL": 59.49,
-  "DOGE": 0.04991
+  "BTC": 48367.04,
+  "ETH": 1565.54,
+  "SOL": 60.43,
+  "DOGE": 0.05015
  },
  "vivos": 5
 }
