@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 242,
+ "ciclos": 243,
  "bots": [
   {
    "id": 1,
@@ -32,7 +32,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 116.44
+   "equity": 117.3
   },
   {
    "id": 2,
@@ -63,19 +63,19 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 54.17
+   "equity": 55.38
   },
   {
    "id": 3,
    "nombre": "Éter",
    "moneda": "ETH",
    "capital_inicial": 7.0,
-   "efectivo": 0.6748737794360844,
+   "efectivo": 0.7021279570503625,
    "posicion": {
-    "entrada": 1519.39,
-    "margen": 5.176856048672895,
-    "cantidad": 0.0034071937084441087,
-    "abierta": "2026-12-23 01:43 UTC"
+    "entrada": 1607.88,
+    "margen": 5.385918777931647,
+    "cantidad": 0.0033497019540834187,
+    "abierta": "2026-12-25 12:47 UTC"
    },
    "genes": {
     "ema_rapida": 12,
@@ -90,11 +90,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 4,
-   "ganadas": 0,
+   "operaciones": 5,
+   "ganadas": 1,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 6.03
+   "equity": 6.09
   },
   {
    "id": 4,
@@ -125,7 +125,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.68
+   "equity": 5.76
   },
   {
    "id": 5,
@@ -156,7 +156,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 4.61
+   "equity": 4.64
   }
  ],
  "historial": {
@@ -402,7 +402,8 @@
    48367.04,
    48198.53,
    49149.77,
-   49637.0
+   49637.0,
+   50233.57
   ],
   "ETH": [
    2446.86,
@@ -646,7 +647,8 @@
    1565.54,
    1528.02,
    1557.48,
-   1572.65
+   1572.65,
+   1607.88
   ],
   "SOL": [
    106.08,
@@ -890,7 +892,8 @@
    60.43,
    59.64,
    61.07,
-   61.63
+   61.63,
+   62.24
   ],
   "DOGE": [
    0.08165,
@@ -1134,10 +1137,13 @@
    0.05015,
    0.04907,
    0.04998,
-   0.05044
+   0.05044,
+   0.05097
   ]
  },
  "eventos": [
+  "2026-12-25 12:47 UTC · Éter compra ETH a 1,607.8800 (margen $5.39, x1)",
+  "2026-12-25 12:47 UTC · Éter cierra ETH (take profit): +0.27 USD",
   "2026-12-24 14:36 UTC · Solar compra SOL a 60.4300 (margen $3.63, x2)",
   "2026-12-24 14:36 UTC · Satoshi compra BTC a 48,367.0400 (margen $70.16, x1)",
   "2026-12-24 06:58 UTC · Halcón compra BTC a 47,597.8700 (margen $32.38, x3)",
@@ -2149,15 +2155,19 @@
   [
    "2026-12-25 05:55 UTC",
    186.93
+  ],
+  [
+   "2026-12-25 12:47 UTC",
+   189.17
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-25 05:55 UTC",
+ "actualizado": "2026-12-25 12:47 UTC",
  "precios": {
-  "BTC": 49637.0,
-  "ETH": 1572.65,
-  "SOL": 61.63,
-  "DOGE": 0.05044
+  "BTC": 50233.57,
+  "ETH": 1607.88,
+  "SOL": 62.24,
+  "DOGE": 0.05097
  },
  "vivos": 5
 }
