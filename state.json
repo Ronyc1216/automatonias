@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 255,
+ "ciclos": 256,
  "bots": [
   {
    "id": 1,
@@ -32,7 +32,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 115.81
+   "equity": 114.57
   },
   {
    "id": 2,
@@ -63,19 +63,19 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 53.29
+   "equity": 51.54
   },
   {
    "id": 3,
    "nombre": "Éter",
    "moneda": "ETH",
    "capital_inicial": 7.0,
-   "efectivo": 0.7021279570503625,
+   "efectivo": 0.6715163176813395,
    "posicion": {
-    "entrada": 1607.88,
-    "margen": 5.385918777931647,
-    "cantidad": 0.0033497019540834187,
-    "abierta": "2026-12-25 12:47 UTC"
+    "entrada": 1547.15,
+    "margen": 5.151101460596047,
+    "cantidad": 0.0033294130889674864,
+    "abierta": "2026-12-28 07:03 UTC"
    },
    "genes": {
     "ema_rapida": 12,
@@ -90,11 +90,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 5,
+   "operaciones": 6,
    "ganadas": 1,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.99
+   "equity": 5.82
   },
   {
    "id": 4,
@@ -125,7 +125,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.45
+   "equity": 5.36
   },
   {
    "id": 5,
@@ -410,7 +410,8 @@
    49821.26,
    49918.22,
    49883.52,
-   49206.93
+   49206.93,
+   48351.4
   ],
   "ETH": [
    2446.86,
@@ -667,7 +668,8 @@
    1598.9,
    1597.4,
    1595.88,
-   1578.2
+   1578.2,
+   1547.15
   ],
   "SOL": [
    106.08,
@@ -924,7 +926,8 @@
    60.53,
    60.74,
    60.63,
-   59.69
+   59.69,
+   58.91
   ],
   "DOGE": [
    0.08165,
@@ -1181,10 +1184,13 @@
    0.04888,
    0.04858,
    0.04863,
-   0.0481
+   0.0481,
+   0.04762
   ]
  },
  "eventos": [
+  "2026-12-28 07:03 UTC · Éter compra ETH a 1,547.1500 (margen $5.15, x1)",
+  "2026-12-28 07:03 UTC · Éter cierra ETH (stop loss): -0.23 USD",
   "2026-12-27 02:30 UTC · Dogo cierra DOGE (tendencia a la baja): -0.02 USD",
   "2026-12-25 12:47 UTC · Éter compra ETH a 1,607.8800 (margen $5.39, x1)",
   "2026-12-25 12:47 UTC · Éter cierra ETH (take profit): +0.27 USD",
@@ -2251,15 +2257,19 @@
   [
    "2026-12-28 00:21 UTC",
    184.99
+  ],
+  [
+   "2026-12-28 07:03 UTC",
+   181.74
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-28 00:21 UTC",
+ "actualizado": "2026-12-28 07:03 UTC",
  "precios": {
-  "BTC": 49206.93,
-  "ETH": 1578.2,
-  "SOL": 59.69,
-  "DOGE": 0.0481
+  "BTC": 48351.4,
+  "ETH": 1547.15,
+  "SOL": 58.91,
+  "DOGE": 0.04762
  },
  "vivos": 5
 }
