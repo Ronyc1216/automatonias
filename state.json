@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 259,
+ "ciclos": 260,
  "bots": [
   {
    "id": 1,
@@ -32,7 +32,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 114.91
+   "equity": 114.09
   },
   {
    "id": 2,
@@ -63,7 +63,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 52.01
+   "equity": 50.86
   },
   {
    "id": 3,
@@ -94,20 +94,15 @@
    "ganadas": 1,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.85
+   "equity": 5.8
   },
   {
    "id": 4,
    "nombre": "Solar",
    "moneda": "SOL",
    "capital_inicial": 7.0,
-   "efectivo": 1.9100016576889502,
-   "posicion": {
-    "entrada": 60.43,
-    "margen": 3.6279984731087604,
-    "cantidad": 0.12007276098324543,
-    "abierta": "2026-12-24 14:36 UTC"
-   },
+   "efectivo": 5.384660010656447,
+   "posicion": null,
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 27,
@@ -121,11 +116,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 2,
+   "operaciones": 3,
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.45
+   "equity": 5.38
   },
   {
    "id": 5,
@@ -414,7 +409,8 @@
    48351.4,
    48563.45,
    49093.42,
-   48582.04
+   48582.04,
+   48015.69
   ],
   "ETH": [
    2446.86,
@@ -675,7 +671,8 @@
    1547.15,
    1543.25,
    1577.41,
-   1556.62
+   1556.62,
+   1538.89
   ],
   "SOL": [
    106.08,
@@ -936,7 +933,8 @@
    58.91,
    59.02,
    59.99,
-   59.73
+   59.73,
+   59.51
   ],
   "DOGE": [
    0.08165,
@@ -1197,10 +1195,12 @@
    0.04762,
    0.04713,
    0.04731,
-   0.04689
+   0.04689,
+   0.0459
   ]
  },
  "eventos": [
+  "2026-12-29 16:42 UTC · Solar cierra SOL (tendencia a la baja): -0.15 USD",
   "2026-12-28 07:03 UTC · Éter compra ETH a 1,547.1500 (margen $5.15, x1)",
   "2026-12-28 07:03 UTC · Éter cierra ETH (stop loss): -0.23 USD",
   "2026-12-27 02:30 UTC · Dogo cierra DOGE (tendencia a la baja): -0.02 USD",
@@ -2285,15 +2285,19 @@
   [
    "2026-12-29 08:29 UTC",
    182.67
+  ],
+  [
+   "2026-12-29 16:42 UTC",
+   180.58
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-29 08:29 UTC",
+ "actualizado": "2026-12-29 16:42 UTC",
  "precios": {
-  "BTC": 48582.04,
-  "ETH": 1556.62,
-  "SOL": 59.73,
-  "DOGE": 0.04689
+  "BTC": 48015.69,
+  "ETH": 1538.89,
+  "SOL": 59.51,
+  "DOGE": 0.0459
  },
  "vivos": 5
 }
