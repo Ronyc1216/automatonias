@@ -1,19 +1,19 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 265,
+ "ciclos": 266,
  "bots": [
   {
    "id": 1,
    "nombre": "Satoshi",
    "moneda": "BTC",
    "capital_inicial": 120.0,
-   "efectivo": 44.43555500633782,
+   "efectivo": 45.465604762751326,
    "posicion": {
-    "entrada": 48367.04,
-    "margen": 70.16019193939555,
-    "cantidad": 0.0014505785745705245,
-    "abierta": "2026-12-24 14:36 UTC"
+    "entrada": 50800.05,
+    "margen": 71.78655822663539,
+    "cantidad": 0.001413119834067789,
+    "abierta": "2026-12-31 03:12 UTC"
    },
    "genes": {
     "ema_rapida": 8,
@@ -28,11 +28,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 1,
-   "ganadas": 0,
+   "operaciones": 2,
+   "ganadas": 1,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 116.54
+   "equity": 117.25
   },
   {
    "id": 2,
@@ -63,19 +63,19 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 54.3
+   "equity": 56.54
   },
   {
    "id": 3,
    "nombre": "Éter",
    "moneda": "ETH",
    "capital_inicial": 7.0,
-   "efectivo": 0.6715163176813395,
+   "efectivo": 0.7003408058945952,
    "posicion": {
-    "entrada": 1547.15,
-    "margen": 5.151101460596047,
-    "cantidad": 0.0033294130889674864,
-    "abierta": "2026-12-28 07:03 UTC"
+    "entrada": 1641.75,
+    "margen": 5.372209808117536,
+    "cantidad": 0.0032722459620024586,
+    "abierta": "2026-12-31 03:12 UTC"
    },
    "genes": {
     "ema_rapida": 12,
@@ -90,19 +90,24 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 6,
-   "ganadas": 1,
+   "operaciones": 7,
+   "ganadas": 2,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.95
+   "equity": 6.07
   },
   {
    "id": 4,
    "nombre": "Solar",
    "moneda": "SOL",
    "capital_inicial": 7.0,
-   "efectivo": 5.384660010656447,
-   "posicion": null,
+   "efectivo": 1.8426306556466359,
+   "posicion": {
+    "entrada": 61.22,
+    "margen": 3.5000290069266904,
+    "cantidad": 0.11434266602178016,
+    "abierta": "2026-12-31 03:12 UTC"
+   },
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 27,
@@ -120,7 +125,7 @@
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.38
+   "equity": 5.34
   },
   {
    "id": 5,
@@ -415,7 +420,8 @@
    47978.9,
    48609.44,
    48635.57,
-   49705.52
+   49705.52,
+   50800.05
   ],
   "ETH": [
    2446.86,
@@ -682,7 +688,8 @@
    1537.2,
    1571.67,
    1567.53,
-   1583.99
+   1583.99,
+   1641.75
   ],
   "SOL": [
    106.08,
@@ -949,7 +956,8 @@
    59.12,
    60.14,
    59.41,
-   59.91
+   59.91,
+   61.22
   ],
   "DOGE": [
    0.08165,
@@ -1216,10 +1224,16 @@
    0.04589,
    0.0466,
    0.04627,
-   0.04663
+   0.04663,
+   0.04768
   ]
  },
  "eventos": [
+  "2026-12-31 03:12 UTC · Solar compra SOL a 61.2200 (margen $3.50, x2)",
+  "2026-12-31 03:12 UTC · Éter compra ETH a 1,641.7500 (margen $5.37, x1)",
+  "2026-12-31 03:12 UTC · Éter cierra ETH (take profit): +0.28 USD",
+  "2026-12-31 03:12 UTC · Satoshi compra BTC a 50,800.0500 (margen $71.79, x1)",
+  "2026-12-31 03:12 UTC · Satoshi cierra BTC (take profit): +3.09 USD",
   "2026-12-29 16:42 UTC · Solar cierra SOL (tendencia a la baja): -0.15 USD",
   "2026-12-28 07:03 UTC · Éter compra ETH a 1,547.1500 (margen $5.15, x1)",
   "2026-12-28 07:03 UTC · Éter cierra ETH (stop loss): -0.23 USD",
@@ -2329,15 +2343,19 @@
   [
    "2026-12-30 22:51 UTC",
    186.62
+  ],
+  [
+   "2026-12-31 03:12 UTC",
+   189.65
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2026-12-30 22:51 UTC",
+ "actualizado": "2026-12-31 03:12 UTC",
  "precios": {
-  "BTC": 49705.52,
-  "ETH": 1583.99,
-  "SOL": 59.91,
-  "DOGE": 0.04663
+  "BTC": 50800.05,
+  "ETH": 1641.75,
+  "SOL": 61.22,
+  "DOGE": 0.04768
  },
  "vivos": 5
 }
