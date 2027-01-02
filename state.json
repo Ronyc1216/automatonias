@@ -1,7 +1,7 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 274,
+ "ciclos": 275,
  "bots": [
   {
    "id": 1,
@@ -60,13 +60,8 @@
    "nombre": "Éter",
    "moneda": "ETH",
    "capital_inicial": 7.0,
-   "efectivo": 0.6703180153082977,
-   "posicion": {
-    "entrada": 1581.11,
-    "margen": 5.141909461918602,
-    "cantidad": 0.003252088382161015,
-    "abierta": "2026-12-31 18:12 UTC"
-   },
+   "efectivo": 5.55474012748092,
+   "posicion": null,
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 33,
@@ -80,11 +75,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 8,
+   "operaciones": 9,
    "ganadas": 2,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.64
+   "equity": 5.55
   },
   {
    "id": 4,
@@ -414,7 +409,8 @@
    49429.25,
    49069.88,
    46756.23,
-   46990.33
+   46990.33,
+   46813.87
   ],
   "ETH": [
    2446.86,
@@ -690,7 +686,8 @@
    1614.07,
    1611.72,
    1532.85,
-   1528.18
+   1528.18,
+   1511.0
   ],
   "SOL": [
    106.08,
@@ -966,7 +963,8 @@
    60.74,
    60.87,
    57.4,
-   57.6
+   57.6,
+   57.17
   ],
   "DOGE": [
    0.08165,
@@ -1242,10 +1240,12 @@
    0.04652,
    0.0461,
    0.04343,
-   0.04384
+   0.04384,
+   0.04341
   ]
  },
  "eventos": [
+  "2027-01-02 14:41 UTC · Éter cierra ETH (stop loss): -0.26 USD",
   "2027-01-02 00:57 UTC · Solar cierra SOL (stop loss): -0.48 USD",
   "2027-01-02 00:57 UTC · Halcón cierra BTC (tendencia a la baja): -2.29 USD",
   "2027-01-02 00:57 UTC · Satoshi cierra BTC (stop loss): -3.73 USD",
@@ -2403,15 +2403,19 @@
   [
    "2027-01-02 07:25 UTC",
    172.95
+  ],
+  [
+   "2027-01-02 14:41 UTC",
+   172.86
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2027-01-02 07:25 UTC",
+ "actualizado": "2027-01-02 14:41 UTC",
  "precios": {
-  "BTC": 46990.33,
-  "ETH": 1528.18,
-  "SOL": 57.6,
-  "DOGE": 0.04384
+  "BTC": 46813.87,
+  "ETH": 1511.0,
+  "SOL": 57.17,
+  "DOGE": 0.04341
  },
  "vivos": 5
 }
