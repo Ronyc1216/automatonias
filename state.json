@@ -1,20 +1,15 @@
 {
  "creado": "2026-10-21 03:16 UTC",
  "contador": 5,
- "ciclos": 272,
+ "ciclos": 273,
  "bots": [
   {
    "id": 1,
    "nombre": "Satoshi",
    "moneda": "BTC",
    "capital_inicial": 120.0,
-   "efectivo": 44.20863114647371,
-   "posicion": {
-    "entrada": 49097.05,
-    "margen": 69.80189729085512,
-    "cantidad": 0.0014217126546473794,
-    "abierta": "2026-12-31 18:12 UTC"
-   },
+   "efectivo": 110.28371147782953,
+   "posicion": null,
    "genes": {
     "ema_rapida": 8,
     "ema_lenta": 37,
@@ -28,24 +23,19 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 3,
+   "operaciones": 4,
    "ganadas": 1,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 113.97
+   "equity": 110.28
   },
   {
    "id": 2,
    "nombre": "Halcón",
    "moneda": "BTC",
    "capital_inicial": 60.0,
-   "efectivo": 17.62849595147928,
-   "posicion": {
-    "entrada": 47597.87,
-    "margen": 32.37556648572871,
-    "cantidad": 0.0020405681904922665,
-    "abierta": "2026-12-24 06:58 UTC"
-   },
+   "efectivo": 47.71418297149004,
+   "posicion": null,
    "genes": {
     "ema_rapida": 8,
     "ema_lenta": 34,
@@ -59,11 +49,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 2,
+   "operaciones": 3,
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 53.01
+   "equity": 47.71
   },
   {
    "id": 3,
@@ -94,20 +84,15 @@
    "ganadas": 2,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.91
+   "equity": 5.66
   },
   {
    "id": 4,
    "nombre": "Solar",
    "moneda": "SOL",
    "capital_inicial": 7.0,
-   "efectivo": 1.8426306556466359,
-   "posicion": {
-    "entrada": 61.22,
-    "margen": 3.5000290069266904,
-    "cantidad": 0.11434266602178016,
-    "abierta": "2026-12-31 03:12 UTC"
-   },
+   "efectivo": 4.866491064192225,
+   "posicion": null,
    "genes": {
     "ema_rapida": 12,
     "ema_lenta": 27,
@@ -121,11 +106,11 @@
    "vivo": true,
    "nacio": "2026-10-21 03:16 UTC",
    "murio": null,
-   "operaciones": 3,
+   "operaciones": 4,
    "ganadas": 0,
    "hijos": 0,
    "alerta_50": false,
-   "equity": 5.3
+   "equity": 4.87
   },
   {
    "id": 5,
@@ -427,7 +412,8 @@
    49181.64,
    49153.06,
    49429.25,
-   49069.88
+   49069.88,
+   46756.23
   ],
   "ETH": [
    2446.86,
@@ -701,7 +687,8 @@
    1594.7,
    1590.81,
    1614.07,
-   1611.72
+   1611.72,
+   1532.85
   ],
   "SOL": [
    106.08,
@@ -975,7 +962,8 @@
    59.61,
    59.94,
    60.74,
-   60.87
+   60.87,
+   57.4
   ],
   "DOGE": [
    0.08165,
@@ -1249,10 +1237,14 @@
    0.04605,
    0.04605,
    0.04652,
-   0.0461
+   0.0461,
+   0.04343
   ]
  },
  "eventos": [
+  "2027-01-02 00:57 UTC · Solar cierra SOL (stop loss): -0.48 USD",
+  "2027-01-02 00:57 UTC · Halcón cierra BTC (tendencia a la baja): -2.29 USD",
+  "2027-01-02 00:57 UTC · Satoshi cierra BTC (stop loss): -3.73 USD",
   "2026-12-31 18:12 UTC · Éter compra ETH a 1,581.1100 (margen $5.14, x1)",
   "2026-12-31 18:12 UTC · Éter cierra ETH (stop loss): -0.23 USD",
   "2026-12-31 18:12 UTC · Satoshi compra BTC a 49,097.0500 (margen $69.80, x1)",
@@ -2399,15 +2391,19 @@
   [
    "2027-01-01 19:48 UTC",
    182.64
+  ],
+  [
+   "2027-01-02 00:57 UTC",
+   172.97
   ]
  ],
  "alerta_colonia": false,
- "actualizado": "2027-01-01 19:48 UTC",
+ "actualizado": "2027-01-02 00:57 UTC",
  "precios": {
-  "BTC": 49069.88,
-  "ETH": 1611.72,
-  "SOL": 60.87,
-  "DOGE": 0.0461
+  "BTC": 46756.23,
+  "ETH": 1532.85,
+  "SOL": 57.4,
+  "DOGE": 0.04343
  },
  "vivos": 5
 }
